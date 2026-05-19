@@ -1,0 +1,237 @@
+﻿Order,Item,Customer Name,Recipient Name,Flower Choice,Coffee / Non-Coffee,Pet Bottle,Delivery Address,Delivery Date,Delivery Time,Price
+Order 000180A,Flower and Coffee ,Rosette Lopez,Jheabbie Cadalso,White Gypso,Spanish Latte,No,"Latitude, Cebu Business Park",10-Jun-25,1:30 PM,855
+Order 000180A,Flower and Coffee,Sarah,Antonette,Gan Rose Pink Light,Matcha Latte,No,"Mabuhay Tower, Cebu Business Park, Cebu City",11-Jun-25,5:00 PM,390
+Order 000180A,Flower and Coffee,Jen Orosco,Edwin Orosco,Blue Peony,Coffee,Yes,"Kobes Digital Solution Trading Corp. Hi-way, Purok Proper, N. Bacalso Ave, Minglanilla, 6046 Cebu",14-Jun-25,3:30 PM,730
+Order 000194A,Flower and Coffee ,Merian Hernandez,John Martin Tuaño,Blue Flower,Coffee,No,"Singson village, 2 taal street",15-Jun-25,8:00 AM,480
+Order 000192A ,Flower and Coffee,Liezl Rabaya,Ruel Rabaya,Blue Rose,Caramel Machiatto,No,B5 L1 Tali Plaisn Subd Dawis Road Tabunok Talisay,15-Jun-25,8:00 AM,640
+Order 000190A, Flower and Coffee ,Mary Jean Paden,Kent Paden,Dried Blue Rose,Cafe Latte ,No,Zone 2 438 Tangke Talisay City Cebu,15-Jun-25,8:00 AM,640
+Order 000191A,Flower and Coffee,Marcel Lacbain,Marcel Lacbain,Blue Sunflower,Americano,Yes,Pick-Up,15-Jun-25,8:30 AM,520
+Order 000195A,Flower and Coffee,Conie Cabanig,Dada Mhakoy,Blue Peony,Caramel Macchiato,No,"Woodcrest Residences, Gervacio Quijada St., Guadalupe Cebu city",15-Jun-25,9:00 AM,690
+Order 000193A,Flower and Coffee,Frances Therese Monteron, Lolo Tiboy,Blue Sunflower, Hot Americano,No,"#30 Paseo San Ramon, R. Arcenas",15-Jun-25,9:30 AM,480
+Order 000196A ,Flower and Coffee,Gladys,Norbert,Blue Sunflower,Iced Spanish Latte,Yes,"Gloria’s Apartment, Brgy Mohon, Talisay",15-Jun-25,9:30 AM,520
+Order 000197A ,Flower and Coffee,Dyan De Dios,"Cesario III ""Jon2x"" De Dios",Blue Sunflower,Salted Caramel,No,"NATIONAL GRID CORPORATION OF THE PHILIPPINES - QUIOT PARDO STATION #13 Genes Compound, Cebu City",15-Jun-25,10:00 AM,480
+Order 000203A, Flower and Coffee,Joseph Victor M. Campos,Edwin N. Campos,Blue Rose,Iced Americano,No,"531-2 Maharlika Road, Brgy. Bulacao, Talisay City, Cebu",15-Jun-25,10:30 AM,640
+Order 000198A,Flower and Coffee,Glad Purifoy ,Bill Purifoy ,Blue Rose,Coffee ,Yes,Building 1 Unit 1418 Amalfi Condominium City Di Mare South Road Properties Cebu City ,15-Jun-25,10:30 AM,680
+Order 000199A,Flower and Coffee,Rosechel Leona,Jason,Fresh Blue Carnations ,Vanilla Latte,No,38 Park Avenue India St Lahug Cebu City,15-Jun-25,10:30 AM,764
+Order 000202A,Bouquet,Ryan Gabutan,JLM,Pink Carnations,No,No,22- C JN JUMALON STREET BASAK PARDO CEBU CITY,15-Jun-25,1:00 PM,937
+Order 000203A,Flower and Coffee,Mhy Baliong,Rommel Daniot,Blue Sunflower,Iced Coffee,Yes,Stronghold Glass Aluminum Hernan Cortes St. Banilad Mandaue,15-Jun-25,1:30 PM,520
+Order 000206A, Flower and Coffee,Cherie Lou Capul,Jose Marco Martinez,Blue Sunflower,Iced Coffee,No,695 Ml Quezon Avenue Casuntingan Mandaue,15-Jun-25,2:30 PM,480
+Order 000212A,Flower and Coffee,Olivette Omambac,Sir Weng,Gan Rose Dark,Iced Matcha Latte,No,"Chinabank Savings Inc, 2nd Flr JSP Bldg, General Maxilom Ave., Cebu City ",16-Jun-25,9:00 AM,390
+Order 000211A,Flower and Coffee,Mia,Trisha ,Pink Gan Rose,Iced Caramel Macchiato ,No,Peaches Play Center,16-Jun-25,5:00 PM,390
+Order 000214A,Flower and Coffee,Jubert Hermosa,Gift,Pink Peony,Hot Spanish Latte,Yes,Sail Centre Commercal Complex,17-Jun-25,12:00 PM,730
+Order 000213A,Flower and Coffee,Harvy Torres,Caryl Jill Belda,Pink Carnation,Hot Caramel Machiatto,No,"BDO Parkmall Units 29-31 Parkmall No. 168 Ouano Avenue, Reclamation Road, Mandaue City, Cebu",17-Jun-25,12:30 PM,730
+Order 000215A,Flower and Coffee ,Hannah Samson,Criselda ,Large Purple Rose,Matcha Latte,No,"8WP7+H75, Ginza Plaza, J. Panis Street, Kasambagan, Cebu City, 6000 Cebu",17-Jun-25,2:30 PM,670
+Order 000217A, Flower and Coffee,Leigh Sanchez,Trisha Noreen ,Blue Sunflower,Hot Latte,No,Quality Care Trading and Services Air Conditioner Dealer Service Center,17-Jun-25,5:00 PM,480
+Order 000218A,Flower and Coffee ,Atheena Dumago,Ace ,Blue Sunflower,Iced ( Salted Caramel) ,No,AAF Apartment North Escario,17-Jun-25,6:00 PM,480
+Order 000220A ,Bouquet,Jeffrey Ramos,Rhiza ,F001,No,No,"Bayanihan Flats, Binaliw Cebu, Delivery balance. Bayanihan Flats, Binaliw One Garden",17-Jun-25,6:30 PM,850
+Order 000219A,Flower Bouquet, Kerny Macado,Jella,"Purple tulips, Carnacions and Paper Roses",No,No,Acacia Steakhouse,17-Jun-25,6:45 PM,"2,000"
+Order 000221A,Flower and Letter,James Espinosa,Kim Leonard Apor, Rose Flower,No,No,"Bankways Bldg., Gov. M. Cuenco Ave., Sitio Baca, Banilad, Cebu City, 6000",18-Jun-25,6:30 PM,670
+Order 000222A,Bouquet,John Paul,My Baby Rinssel ,D002,Non-Coffee Iced,Yes,Urban Deca Homes Tower-1 Banilad Mandaue City,19-Jun-25,9:00 AM,"1,740"
+Order 000223C,Black Red Rose with Korean Bag,Jasper Sebastian,Maris, Black Red Rose with Korean Bag,Hot Caramel Machiatto,No,"House 1, 1st Street Jamestown Subd San Roque, Talisay City",19-Jun-25,11:00 AM,"1,700"
+Order 000224A, Flower and Coffee,Leigh Sanchez,Trisha Noreen ,Blue Sunflower,Hot Latte,No,Quality Care Trading and Services Air Conditioner Dealer Service Center,19-Jun-25,3:30 PM,377
+Order 000226A,Flower and Coffee ,Dave and Junnevy,Dhessa Aller,Large Purple Rose,Hot Caramel Macchiato,Yes,Long Se Temple Bldg. Osmeña Blvd. Cebu,20-Jun-25,11:00 AM,710
+Order 000227A,Flower and Coffee,Lee Vaii,Meimei,E002,Drip Coffee,No,Rosales Apartment Purok 3 Sampaguita Rd Lamac Consolacion,20-Jun-25,1:30 PM,"1,500"
+Order 000228A,Flower and Coffee, Stephien,Stephien,Dried Flowers (Peach and/or Yellow Rose),2 Hot Salted Caramel and 1 Iced Caramel Macchiato,No,Southwestern University PHINMA Main Campus,20-Jun-25,3:00 PM,640
+Order 000230A,Flower and Coffee,Rusty,Jenie,Fresh Blue Carnations, Iced Spanish Latte,No,McDonald's Fuente Osmeña Circle,20-Jun-25,3:30 PM,690
+Order 000231A,Flower and Coffee,Johanna Louise Diola,Ian Rod ,Dried Rose Large,Iced Matcha Latte,No,"Essons Manor Apartment, Urgello St., Brgy. Sambag 2, Cebu city",20-Jun-25,4:00 PM,670
+Order 000232A,Flower and Coffee,Jamie Jean Lapinid,Jamie Jean Lapinid,Gan Rose Dark,Iced Matcha Latte,No,Cebu City,20-Jun-25,4:00 PM,390
+Order 000229A,Flower and Coffee,Joyceleen Aralar,Shiela Mae Bayo, Heart Roses & White Gypso,No,No,"Larnil's Boarding House,Banilad, Mandaue Cebu City, Cebu",20-Jun-25,5:00 PM,"1,500"
+Order 000251A,Flower and Coffee,Rayen Manila,Rayen Manila,Dried Red Rose,Iced Spanish Latte,No,JC Residences,26-Jun-25,10:30 AM,670
+Order 000250A,Bouquet,Maria,Jeen Menasalves,Purple Winter,No,No,"BLK 1 Lot 13 Rose St, Metropolis Cebu Phase 1-C, Pulangbato, Cebu",26-Jun-25,12:30 PM,2000
+Order 000249A,Bouquet,USJ-R Lex Circle ,Atty. Elaine T. Bathan,B003 Dried Flowers Bouquet,No,No,Pick-Up,26-Jun-25,1:30 PM,"1,800"
+Order 000254A,Flower and Coffee,CLARICE PAGAY,HAZEL MARIE A. PUERTO,Large Dried Rose Pink,HOT Caramel Macchiato,No,"2nd Floor China Banking Corporation Bldg., D. Jakosalem St. corner Magallanes St., Cebu City",27-Jun-25,9:30 AM,670
+Order 000256A,Bouquet,Irene Rodas,Katrina Rodas,B001,No,No,"Jose Maria del Mar Street Avida Riala Tower 4 Unit 2421, Cebu City",27-Jun-25,10:30 AM,"4,300"
+Order 000259A,Flower and Coffee , Eda Obenieta ,Rhea Robenta ,Light Pink Sunflower,Iced Spanish Latte,No,"Bldg 203 Saekyung Village 1 Marigondon Beach Rd, Lapu-Lapu, 6015 cebu",27-Jun-25,3:00 PM,480
+Order 000231A,Flower and Coffee,Evelyn Cirunay,Evelyn Cirunay,Light Pink Sunflower,Butterscotch,No,"Toyota Talisay, Cebu",27-Jun-25,4:00 PM,480
+Order 000259A,Flower and Coffee, Sheena Montañez,Dave Madaiton,Blue Peony,Hot Americano,No,"Cebu Bethel Temple Assemblies, 403 B. Rodriguez St. Espina Village, Cebu City",27-Jun-25,5:30 PM,690
+Order 000254A,Flower and Coffee,Christian Panerio,Christian Panerio,Purple Large Rose,No,No,Pick-Up,28-Jun-25,10:30 AM,670
+Order 000260A,Flower and Coffee,Macarthur Ravelo,Sheena Redila,Blue Dried Rose Large,Spanish Latte,No,"40B Don Gervacio Quijada St. Guadalupe, Cebu City",28-Jun-25,12:00 PM,670
+Order 000252A,Flower and Cake,Miriam Mae Catadman,Miriam Mae Catadman,Pink Carnation,No,No,"Far Exports, Talisay City, Cebu",28-Jun-25,2:30 PM,"1,400"
+Order 000255A,Flower and Coffee,Kat,Virgie Rose Pagunsan,Daisy Carnation,Salted Caramel,No,"Baseline center (Abaca Baking Company) Juana Osmeña St, Cebu City, 6000 Cebu",30-Jun-25,12:15 PM,730
+Order 000253A,Flower and Cake, Paolo,Blank,Carnacions ,No,No,Robinsons Fuente,30-Jun-25,1:45 PM,"1,400"
+Order 000256A,Flower and Coffee,Mara Erika Licardo ,Mara Erika Licardo ,Blue Sunflower,Coffee,No,"RedDoorz Plus New Era Hotel, Mabolo",30-Jun-25,2:30 PM,480
+Order 000257A,Flower and Coffee ,Junnevy Millora,Shiryll Go, Fresh Carnacions ,Spanish Latte (Hot),No,"209 Greenhills Road, Casuntinganm, Mandaue City, Cebu",30-Jun-25,2:30 PM,690
+Order 000258A,Flower and Coffee,Roldan Villanueva ,Alyssa Marie Bemsi,Purple large Rose,Salted Caramel HOT,No,101 Kalawisan Lapu-Lapu City,30-Jun-25,5:30 PM,670
+Order 000259A,Flower and Coffee,Jubert Hermosa,GIft,Dark Purple Large Rose,Iced Butterscotch,No, Sail Centre Commercial Complex,30-Jun-25,5:30 PM,670
+Order 000260B,Bouquet ,Neil Josef Ramos,Blank,Dried Pink Flowers Bouquet,No,No,Pick-Up,1-Jul-25,5:30 PM,730
+Order 000269A,Flower and Coffee,Tricia ,Amelia ,Daisy Carnation ,Iced Spanish Latte,No,"Edades Building, La guardia, Lahug",2-Jul-25,12:00 PM,730
+Order 000275A,Flower and Coffee, Amerah S. Dataman,Amerah S. Dataman,Gan Rose Dark,Iced Caramel Macchiato ,No,"BSLM DORMITORY, BANAWA CEBU CITY",3-Jul-25,10:00 AM,390
+Order 000263B,Bouquet,Mylene,Antheresa Mae Tanjay,F003,No,No,"MDCT Bldg., Cebu Business Park, Cebu City",3-Jul-25,11:00 AM,730
+Order 000272A,Flower and Coffee,KM Ilustrisimo,May Ann Forrosuelo,Tri Color Carnation (Pink),Matcha Latte,No,BDO Osmeña Branch near Virginia ,3-Jul-25,11:00 AM,690
+Order 000261A,Flower and Coffee,Aiza Mae V. Gom-os,Juancho Rizanor D. Alcantara,Blue Rose,Hot Spanish Latte,No,"171 A S.B. Cabahug, Mandaue, 6014 Cebu",3-Jul-25,1:00 PM,640
+Order 000271B,Bouquet,Miriam Gallentes ,Miriam Gallentes ,Dried Brown Flowers,No,No,Maria Montessori ,3-Jul-25,9:00 AM,
+Order 000273B,Bouquet,Tifany Uy,Tifany Uy,B001,No,No,"422 Gerbera Street Maryville Subdivision, Talamban ",4-Jul-25,9:00 AM,"4,300"
+Order 000265B,Bouquet,Brexie Rose Noto,Brexie Rose Noto,Fresh roses white/blue,No,No,Pick-Up,4-Jul-25,10:30 AM,"1,500"
+Order 000267A,Flower and Coffee,Axl Lewis,Michelle Abella,Purple Large Rose,No,No,"Carlock Garden Residences, Cebu City",4-Jul-25,12:00 PM,670
+Order 000274B,Bouquet,Ann Villena,Iana,Custom Bouquet,No,No,Pick-Up,4-Jul-25,1:30 PM,
+Order 000276A,Flower and Coffee,Clarisse Casinillo,Aryl,Tri Color Carnation ,Iced Caramel Macchiato,No,Sta. Rosa de Lima Chapel,4-Jul-25,2:00 PM,690
+Order 000262A,Flower and Coffee,Jhon Kenrick Villaces,Ester Linda Condia,Gan Rose Dark,Hot Spanish Latte,No,Horizon 101,4-Jul-25,3:00 PM,390
+Order 000270B,Bouquet,Angelique Rowen Legaspi,Sedreek Tom Que,Sunflower,No,No,UP Cebu,4-Jul-25,3:00 PM,880
+Order 000280B,Flower and Coffee,Lala,Lala,Pink Roses,Spanish Latte,Yes,Pick-Up,4-Jul-25,3:00 PM,710
+Order 000279A,Flower and Coffee,Sweden Ibale,For Karl Osua ,Blue Sunflower,Spanish Latte,No,"Waterfront Hotel and Casino, Lahug",4-Jul-25,4:00 PM,480
+Order 000264B,Bouquet,Che Bongo,Marielle Dela Cruz,F001 ,No,No,3622 Sangi New Road Lapu-lapu City,4-Jul-25,5:00 PM,850
+Order 000277A,Flowers x Cake x Bouquet ,Florence Tumulak,Florence Tumulak,Blue flowers for cake and B002,Iced Caramel Macchiato,No,Sta. Rosa de Lima Chapel,4-Jul-25,7:00 PM,"4,700"
+Order 000268A,Flower and Coffee,Jheliane Marie ,Marita,Gan Rose Light,Cold Coffee,Yes,"49 L. Flores St., Pasil Cebu City, 6000",5-Jul-25,1:00 PM,430
+Order 000266A,Flower and Coffee,Anne Marie Famas,Princess May Polistico,Large Dried Rose Pink,Iced Caramel Macchiato,No,Avida Towers Riala Tower 2,5-Jul-25,2:40 PM,670
+Order 000280A,Flower and Coffee ,Chutnie ,Chutnie ,Yellow Large Rose,Iced Spanish Latte,No,"WES bldg 28 J Llorente St., Cebu City",7-Jul-25,2:00 PM,670
+Order 000282A,Flower and Coffee ,Ken,Julia,Gan Rose Dark,Iced Spanish Latte,No,Cynthia's Apartelle P. Cabanatan Street Mabolo,7-Jul-25,4:00 PM,390
+Order 000281A,Flower and Coffee ,Diovan Libres ,Joyjoy,Roses, Iced Spanish Latte,No,"JD Residences, Urgello St., Cebu city",7-Jul-25,7:00 PM,670
+Order 000283A,Flower and Coffee,Jai Cris,Jai Cris,Yellow Gan Roses,Iced Spanish Latte,No,Cebu Landmasters Inc,8-Jul-25,10:00 AM,390
+Order 000284B,Bouquet,Garcia Ae,Mylene Albaño,Small Pink Dried Flower Bouquet,No,No,"LoT 16 Blk 13-A V&G Subdivision, Barangay Nangka Jade St, Consolacion, Cebu",8-Jul-25,11:00 AM,490
+Order 000285A,Flower and Coffee,Danny Jane Alcantara ,Danny Jane Alcantara ,Gan Rose Light,Iced Coffee Salted Caramel ,No,6000 J. Urgello St,8-Jul-25,5:40 PM,390
+Order 000286A,Flower and Coffee,Deg Bick,Belle,Pink Large Dried Rose,Iced Americano,No,"424 Carnation St, Maryville Subdivision, Talamban 6000",8-Jul-25,6:00 PM,670
+Order 000287A, Flower and Coffee , Leshelle de Castro,Ryann John,Blue Sunflower,Hot Spanish Latte,No,"AMBER HOTEL, CEBU",9-Jul-25,7:00 AM,480
+Order 000289A, Flower and Coffee ,Seigfred Tubalado,Anelie U. Salazar,Pink Sunflower,No,No," LANDBANK CARCAR Br, New Public Market, Carcar City, Cebu",9-Jul-25,4:30 PM,480
+Order 000289A, Flower and Coffee ,Seigfred Tubalado,Anelie U. Salazar,Red Big Roses,No,No," LANDBANK CARCAR Br, New Public Market, Carcar City, Cebu",9-Jul-25,4:30 PM,670
+Order 000292A, Flower and Coffee ,Bryan Lozano,Ara Allego,Blue Rose,Iced Caramel Machiato Decaf,No,"NGCP building 11, Nasipit Talamban, Cebu City",9-Jul-25,4:30 PM,640
+Order 000293B,Bouquet,Aaliyah,Michaela,Dried Flowers Carnation,No,No,Pick-Up,10-Jul-25,10:30 AM,
+Order 000297B,Bouquet,Angel Mae Carlson,Mommy Narah,E002,No,No,3731 Maria Theresa Village 1 Brgy Guadalupe Cebu,10-Jul-25,3:30 PM,"1,500"
+Order 000298A,Flower and Coffee,Maverick Mendoza,Mary Rose Doherty,Light Rose,Iced Choco,Yes,"Mandani Bay Suites, Tower 2, Unit 3501",10-Jul-25,3:30 PM,680
+Order 000296A,Flower and Coffee,Aiah Pangniban,Cherry Sanchez,Light Gan Rose,Iced Spanish Latte,No,Mt. Mayon St. Singson Village Mandaue City Cebu,10-Jul-25,5:00 PM,390
+Order 000294B,Bouquet,Cath Cabibil,Elisha,Tulips with Carnacions and Gypso,No,No,"Hope Dormitory, Uytengsu Sambag 1, Cebu City",10-Jul-25,5:30 PM,"4,300"
+Order 000290A,Flower and Coffee,Franc Torres,Franc Torres,Blue Peony,Iced Choco,No,"Gold Aces Cebu Auto Sales, Jamestown, Mantawi Avenue, Tipolo, Mandaue City, Philippines",11-Jul-25,12:00 PM,690
+Order 000291B,Bouquet,Izelle Danzka Labrador,Kyla May Altubar,Hydrangeas,No,No,"F. Cabahug Street Grand Residences North Tower A, Cebu City, Central Visayas 6000, Philippines",11-Jul-25,1:30 PM,
+Order 000299A,Flower and Coffee,Princess Hermo,Jay-Ann Pulvera,Blue Peony,Iced Caramel Macchiato,No,Mandarin Plaza Hotel,11-Jul-25,2:30 PM,690
+Order 000302A,Flower and Coffee,Cristel Cadampog,ANGIE,Small Peach Rose Dried Flower,Iced Salted Caramel,No,Ateneo Mandaue,12-Jul-25,10:00 AM,640
+Order 000300A,Flower and Coffee,Catherine Mae Obach,Catherine Obach,GAN ROSE LIGHT,Iced Spanish Latte,No,University of Cebu Medical Center,12-Jul-25,10:30 AM,390
+Order 000303B,Bouquet,Reynald Lestino,Rizza Mae Abrigo,F004,No,No,"Cebu Oversea Hardware, 82 Plaridel St., Cebu, Cebu Ermita Pob.",12-Jul-25,11:30 AM,880
+Order 000301B,Bouquet,Maria Mikaela Golo,Mikaela,Pingpong and Tulips,No,No,"Waterfront Hotel, Cebu City",12-Jul-25,12:30 PM,
+Order 000304A,Flower and Coffee,Joan Paalisbo,Wife,Light Pink Sunflower,Iced Coffee,No,"Lorman Enterprises, Upper Carreta",12-Jul-25,1:00 PM,480
+Order 000298B,Bouquet,James Dominic,Melj Onclouds,E001,No,No,Pick-Up,12-Jul-25,2:30 PM,"1,650"
+Order 000306A,Flower and Coffee,Jan Maravilla,Rcy Alivio,Gan Rose Dark,Iced Coffee,No,"Building 302, Saekyung Condo, Marigondon, Lapu Lapu, Cebu",12-Jul-25,2:40 PM,390
+Order 000288A,Flower and Coffee,Andrea Amaya,Mom and Dad ,Pink Large Dried Rose,Iced Caramel Macchiato ,No,9 Elizabeth Pond Ext. Cebu City,12-Jul-25,4:00 PM,670
+Order 000288A,Flower and Coffee,Andrea Amaya,"Ama, Lako, Aco",Gan Rose Dark,Hot Chocolate ,No,9 Elizabeth Pond Ext. Cebu City,12-Jul-25,4:00 PM,390
+Order 000307A,Flower and Coffee,France Alimpoos,,Blue Sunflower,No,No," Block 6 Lot 17 Bayswater Subdivision, Pooc, Talisay",13-Jul-25,1:00 PM,480
+Order 000299A,Flower and Coffee,Junnevy Millora,Cristal Jane Ramones,Gypso Yellow,Hot Spanish Latte,No," Room 201A Century Plaza Complex, Juana Osmeña St. Cebu City",14-Jul-25,10:00 AM,390
+Order 000309A,Flower and Coffee,Ralph Ajoc,Julianne Ybañez,Small Peach Rose,Iced Caramel Macchiato,No,Villa Bonita Subdivision Bag-ong Dan Liloan ,14-Jul-25,3:00 PM,640
+Order 000310A,Flower and Coffee,Sarah,Nicka,Pure Gan Rose,Iced Matcha,No,Cebu Exchange Tower,14-Jul-25,5:00 PM,390
+Order 000297A,Flower and Coffee,Warren,Julie,Daisy Carnation ,Spanish Latte,Yes,"Department of Agriculture MES Complex, Highway Maguikay, NS Cabahug st. Mandaue City ",14-Jul-25,5:30 PM,770
+Order 000313A,Flower and Coffee,Neva Jane Bernados,Babe,Pink Large Dried Rose,Iced Spanish Latte,No,"814 first St, Ucma, Cebu City",15-Jul-25,10:00 AM,670
+Order 000314A,Flower and Coffee,Guavin Lood,Eulieville,Blue Peony with Lilies and Tulips,Iced Spanish Latte,Yes,"Ground Floor, SSS Building Jones Osmena Blvd Cebu City",15-Jul-25,3:00 PM,730
+Order 000315A,Flower and Coffee,Elyza Camille Alfeche ,Yuleses Legaspi,Blue Sunflower,No,No,Puesto Restaurant Banawa,16-Jul-25,10:00 AM,480
+Order 000316A,Flower and Coffee,Greeny Diaz,Bing,Small Peace Rose,Hot Blue Ternate x Lemonade ,No,"Landbank Lapu-Lapu, GSO Bldg. ML Quezon National Highway, Pajo, Lapu Lapu city",16-Jul-25,10:00 AM,640
+Order 000295A,Flower and Coffee,MAYBELYN ALFORQUE ,KIERVEN REY DESCARTIN,Blue Sunflower,Iced Choco,No,"Toyota Cebu City, MJ Cuenco Cebu City",16-Jul-25,12:45 PM,480
+Order 000317A,Flower and Coffee,KHRISTINE,HAZEL,Dark Pink Sunflower,Iced Spanish Latte,No,"6th floor 2Quad Building, Cebu Business Park",16-Jul-25,2:00 PM,480
+Order 000318B,Bouquet,KHRISTINE,HAZEL,Light Blue Sunflower,Iced Americano,No,"6th floor 2Quad Building, Cebu Business Park",16-Jul-25,2:00 PM,480
+Order 000319A,Flower and Coffee,Hazel Jane Cabilao,Hazel Jane Cabilao,Dried Purple Large Rose,Iced Coffee,No,0463 Kawit St. Ermita Cebu City,16-Jul-25,7:30 PM,670
+Order 000319A,Flower and Coffee,John Ebarita,Angelicka,Blue Peony,Hot Latte,No,"Nora’s Apartment, Gun-ob, Lapu Lapu City",16-Jul-25,8:00 PM,690
+Order 000311D,Bouquet,Joseph Victor M. Campos,Ma. Fritzie M. Campos,D003,No,No,"531-2 Maharlika Road, Brgy. Bulacao, Talisay City",17-Jul-25,10:30 AM,"1,600"
+Order 000320A,Flower and Coffee,Junnevy Millora,Atty Kevin Kromwel Kong,Blue Sunflower,Hot Spanish Latte,No,"Rosaroso Kong Law Office - Ayaay Arcade, General Maxilom Avenue, Cebu City",17-Jul-25,11:30 AM,480
+Order 000321A,Flower and Coffee,Eric Sabellano,Maan,White Gypso,Iced Spanish Latte,No,Waterfront Hotel Lahug,17-Jul-25,11:30 AM,855
+Order 000322A,Flower and Coffee,Hazel Pon,Rose,Large Blue Rose,Iced Spanish Latte,No,One Montage,17-Jul-25,11:30 AM,670
+Order 000323A,Flower and Coffee,Zed Loren,Dr. Ma. Angelina Estardo,Large Blue Rose,Hot Salted Caramel,No,"Don Mariano Cui Street, Corner J. Llorente Street, Brgy. Capitol Site, Cebu City, Cebu, Philippines 6000",17-Jul-25,12:30 PM,670
+Order 000312A,Flower and Coffee,Kristina Go,Shanika Shannel Macalos,Green Gan Rose,Drip Coffee,No,Pick-Up,17-Jul-25,3:30 PM,390
+Order 000296D,Bouquet,Xyrille Angel Manansala,Jewel “Jiji” Ibajo,Fresh Carnacions ,No,No,"Matutinao House 4493 J Labra St, Cebu City, 6000 Cebu, Philippines ",17-Jul-25,4:00 PM,"1,700"
+Order 000325B,Bouquet,Kian,Maye,Custom Bouquet,No,No,Bonifacio District,18-Jul-25,11:30 AM,
+Order 000332A,Flower and Coffee,Joshua Madulid ,Lovely Mae Malvizo,Red Rose,Iced Caramel Macchiato,No,"Ali Agri Exim Corp Hernan Cortez Extension, Tipolo, Mandaue City",18-Jul-25,4:30 PM,670
+Order 000324A,Flower and Coffee,Ryan Neil,Christel,Small Peach Rose,Hot Spanish Latte,No,Pick-Up,18-Jul-25,5:00 PM,640
+Order 000330A,Flower and Coffee,Rose Ann Sere,Stefan,Small Pink Rose White Carrier,Iced Choco,No,368F and VISITACION ST. CEBU CITY,18-Jul-25,5:00 PM,640
+Order 000331B,Bouquet,MichwithElle,Monica ,3 Sunflowers Bouquet,No,No,"St. Pauls, Guadalupe, Cebu City",19-Jul-25,1:30 PM,"1,400"
+Order 000332B,Bouquet,Melquesidex Jr Pepito,Melquesidex Jr Pepito,F002,No,No,"St. Pauls, Guadalupe, Cebu City",19-Jul-25,4:30 PM,780
+Order 000298A,Flower and Coffee,Myla Abillar,Jane Leyson,Gan Rose Light,Hot Matcha Latte,No,SyCip Law Firm,21-Jul-25,9:30 AM,390
+Order 000326A,Flower and Coffee,SHAYNE CABUS,IRENE ,Red Rose,Iced Spanish Latte,No,"8F Avenir Bldg., Archbishop Reyes Ave., Lahug, Cebu City",21-Jul-25,9:30 AM,670
+Order 000335A,Flower and Coffee,Yed Tuvilla,Donabella Suson,Gan Rose Dark,Iced Spanish Latte,No,"Park Centrale Bldg, Cebu City",21-Jul-25,2:00 PM,390
+Order 000336F,Bouquet,JELAH MAE VILLAPLAZA,Lang-lang,F004,No,No,"Pier 3, Cebu City",21-Jul-25,5:30 PM,880
+Order 000337A,Flower and Coffee,Zah Abella,Dr. Eufemia Pangan ,Light Pink Sunflower ,Iced Spanish Latte,No,Chong hua Medical Mall,21-Jul-25,5:30 PM,480
+Order 000326A,Flower and Coffee,Brant Jallores,Matthew,Blue Carnations + Blue hydrangeas ,Hot Caramel Macchiato,No," Zerenity Hotel and Suites, Cebu City",22-Jul-25,9:30 AM,
+Order 000333A,Flower and Coffee,Danica,Charles,Red Rose,Hot Salted Caramel ,No,The Median Lahug,22-Jul-25,9:30 AM,670
+Order 000338A,Flower and Coffee,Jacquiline Brabante,Ms. ERT 2025 Camille Igot,Gypso with Mix Dried,Iced Matcha Latte,No,Mabuhay Tower IT Park,22-Jul-25,9:30 AM,
+Order 000339A,Flower and Coffee,Karen Aca-ac,Adel Sanoria,Gan Rose Light,Hot Spanish Latte,No,"New York Buffalo Brads, Mango Square ",22-Jul-25,11:00 AM,390
+Order 000340E,Flower and Tote Bag,Bethel Jae San Juan,Nic,E004,No,No,Villa Lucita Subdivision ,22-Jul-25,2:30 PM,"1,990"
+Order 000342A,Flower and Coffee,Jana ,Adrian,Yellow Gan Rose,Iced Caramel Macchiato,No,"Rainbow Laundry Café, Lapu Lapu City",22-Jul-25,3:00 PM,390
+Order 000343A,Flower and Coffee,RKE,Lissa ,Gan Rose Light,Iced Matcha Latte,No,"Donel's Executive Suites, V. Urgello, Sambag 2, Cebu City",22-Jul-25,4:30 PM,390
+Order 000341A ,Flower and Coffee,Joeyliza Mag-aso,Joel and Liza,Red Rose,No,No,Fili Hotel,22-Jul-25,5:00 PM,670
+Order 000347F,Bouquet,Catherine Obach,RAMOS,F004 ,No,No,UC Med,23-Jul-25,3:00 PM,880
+Order 000344A,Flower and Coffee,Faust Torres,Guia,Red Rose,Hot Caramel Macchiato,No,Cebu Doctors Hospital Capitol,23-Jul-25,9:30 AM,670
+Order 000327A ,Flower and Coffee,Andrey Tala,Mia Joy Tejamo,Light Blue Sunflower,Iced Spanish Latte,No,CDU - Dentistry Department,23-Jul-25,10:00 AM,480
+Order 000346A,Flower and Coffee,Mary Jane Taudles,Mary Anne Loquias,Pink Large Dried Rose,Hot Matcha Latte,No,Room 3D VR Apartment Sikatuna Street Cebu City,23-Jul-25,10:30 AM,670
+Order 000328A,Flower and Coffee,Ashleigh Varga,Ashleigh Varga,Blue Sunflower,Iced Spanish Latte,No,"Lumapat Dental Clinic, Urgello",23-Jul-25,11:30 AM,480
+Order 000348B,Bouquet,Nixon Salanap,Cessie, B006,No,No,Chong Hua Fuente ,23-Jul-25,12:00 PM,"1,800"
+Order 000345A,Flower and Coffee,Felix Jr. Ababa, Shaira,Yellow Sunflower ,Iced Spanish Latte,No,"Sitio Panagdait, Basketball Court, Kasambagan, Cebu City, Cebu",23-Jul-25,5:30 PM,520
+Order 000352F,Flower and Cake,Tala,Molin Concepcion,Blue Flowers,No,No,156F Salvador St. Labangon Cebu City,24-Jul-25,11:30 AM,
+Order 000349A,Flower and Coffee,Kaii Hamili,Kate,Light Pink Sunflower,Iced Spanish Latte,No,"Avida Tower Riala Tower 3, IT Park",24-Jul-25,12:30 PM,480
+Order 000351F,Flower and Cake,Erika Lu,Mommy Emmy,Roses and More,No,No,"Blk. 3, Lot 1, Dreamhomes Subd. Guadalajara St. Guadalupe, Cebu City",24-Jul-25,1:30 PM,
+Order 000350A,Flower and Coffee,"Macy, Charles & Bb Marcus",Ana Maureen,Pink Sunflower,No,No,"114F. Llamas Street, Cebu City",24-Jul-25,6:00 PM,480
+Order 000350A,Flower and Coffee,"Macy, Charles & Bb Marcus",Ana Maureen,Blue Sunflower,Hot Americano Espresso,No,"114F. Llamas Street, Cebu City",24-Jul-25,6:00 PM,480
+Order 000349A,Flower and Coffee,Rica Maquilan,Angel Mancha,Gan Rose Light,Strawberry Matcha,No,"D pearl Residences Condominium, Lamac Consolacion Cebu",24-Jul-25,6:30 PM,390
+Order 000354A,Flower and Coffee,Ira Carreon,Kathrina Ybanez,Purple Large Rose,Iced Spanish Latte,No,"3266B 2nd Street, Maria Theresa Village 2, Guadalupe, Cebu City",25-Jul-25,9:30 AM,670
+Order 000353A,Flower and Coffee,Larisa Diaz Roa,Larisa Diaz Roa,"China Rose, Lily, and Tulip",No,No,"Rm 204 Cebu Doc MAB 2, Gov. M. Roa St., Capitol Site",25-Jul-25,11:30 AM,"2,250"
+Order 000355E,Coffee and Bouquet,Glenn Pepito ,"Ryan ""Jinggoy"" Diotay",E002,Hot Latte and Iced Spanish Latte,No,"POINT 21 BADMINTON COURT J. De Veyra St, Cebu City, 6000 Cebu, Philippines",26-Jul-25,11:00 AM,"1,500"
+Order 000357A,Flower and Coffee,Presybelle Lebig,Kin Francis B. Delizo,Light Pink Sunflower,Hot Matcha Latte,No,"Bldg 305, Unit 1203, Saekyung Village 1, Phase 3, Marigondon, Lapu-Lapu City",26-Jul-25,2:00 PM,480
+Order 000356A,Flower and Coffee,Heaven Hamoy,Elsbeth Seno,Red Rose,Hot Spanish Latte,No,"Cityscape Condominuim F. Cabahug Street, Panagdait",26-Jul-25,6:00 PM,670
+Order 000358A,Flower and Coffee,Alfie John Omega,Engr. Ryan Dalida,Dark Blue Sunflower,Iced Caramel Macchiato,No,One Oasis Cebu Panagdait,26-Jul-25,6:00 PM,480
+Order 000350A,Flower and Coffee,Cattleya Wyeth Encarnado,Eric Jay,White Gypso,Iced Americano,No,Southwestern University,28-Jul-25,9:30 AM,855
+Order 000359A,Flower and Coffee,Ray Adrian Langcoy, Kris Alcala,Yellow Gan Rose,Iced Spanish Latte,No,"UCT Cebu Kh Compound, 1st Avenue Road, Mepz 1, Ibo Ibo, Lapu-Lapu City, Cebu Visayas, 6105",28-Jul-25,9:30 AM,390
+Order 000349A,Flower and Coffee,Amy Perpetua,Amy Perpetua,Green Gan Rose,Matcha Latte,No,ACLC COLLEGE OF MANDAUE ,28-Jul-25,11:30 AM,390
+Order 000365A,Flower and Coffee,Lala,Casely,Small Peach Rose,Iced Matcha,No,Ultra Beauty V Rama,28-Jul-25,3:00 PM,640
+Order 000372A,Flower and Coffee,Laiza Binay,Peachy,Light Pink Sunflower,Iced Salted Caramel,No,Susa Ladies Dormitory ,29-Jul-25,11:00 AM,480
+Order 000367A,Flower and Coffee,Niño Ardiza,Evan Gwapa,Tri Color Carnacion,No,No,DepEd Imus,29-Jul-25,12:00 PM,690
+Order 000366A,Flower and Coffee,Nicole Ingking,Marian Concepcion,Tri Color Carnacion,Iced Matcha Latte,No,Urban Deca Homes Banilad Tower 1,29-Jul-25,2:30 PM,690
+Order 000375B,Bouquet,Manel Libanan,Buddy Sampayan,F002,No,No,"SWU Phinma Hall, Sambag 1",29-Jul-25,4:00 PM,780
+Order 000376D,Bouquet,Claire Codilla,Elena,D002,No,No,"Plantation Bay Resort and Spa, Marigondon, Lapu Lapu ",29-Jul-25,7:30 PM,"1,700"
+Order 000373A,Flower and Coffee,Jezevyl,Demple,Dark Pink Gan Rose,Iced Matcha Latte,No,"Cebu Provincial Government, Cebu City",30-Jul-25,9:30 AM,390
+Order 000377C,Flower and Solo Bags,Angelo Pojas,Pia Aliana Pagar ,C001,No,No,"Visayas Med, Cebu City",30-Jul-25,5:00 PM,"1,750"
+Order 000379A,Flower and Coffee,Vam Tigley,Vam Tigley,Small Peach Rose,Iced Latte,No,Mandarin Plaza Hotel,31-Jul-25,2:00 PM,640
+Order 000379A,Flower and Coffee,Vam Tigley,Vam Tigley,Dark Pink Sunflower,Iced Cold Brew,No,Mandarin Plaza Hotel,31-Jul-25,2:00 PM,480
+Order 000381A,Flower and Coffee,Samantha Miranda,Alexa Butawan,Small Peach Rose,Iced Caramel Macchiato,No,Northstar Condominium ,1-Aug-25,10:00 AM,640
+Order 000381A,Flower and Coffee,Samantha Miranda,Angel Chua,Pomelo Pink Peony,Iced Caramel Macchiato,No,Northstar Condominium ,1-Aug-25,10:00 AM,690
+Order 000364A,Flower and Coffee,PRINCESS ANN TUMIG,MY PRINCESS,Tri Color Carnacion,Iced Salted Caramel,No,"CIS Bdlg. (DSWD AICS), General Maxilom Ave., Cebu City",1-Aug-25,10:00 AM,690
+Order 000381A,Flower and Coffee,Khorkie Gorne,Angel Zaragoza ,Gan Rose Light Pink,Matcha Latte,No,"Unit 3, Elijah Homes, Caimito St., Mambaling, Cebu City",1-Aug-25,11:00 AM,390
+Order 000381A,Flower and Coffee,Khorkie Gorne,Leandra Cahambing,Yellow Gan Rose,Matcha Latte,No,"Unit 3, Elijah Homes, Caimito St., Mambaling, Cebu City",1-Aug-25,11:00 AM,390
+Order 000378A,Flower and Coffee,Kevin Alarcon,Rezeile Faith Gandecila ,Gan Rose Dark,Iced Caramel Macchiato ,No,"Happydoc Diagnostics, M. P. Yap St, Capitol Site (Pob.), Cebu City, Cebu, 6000",1-Aug-25,11:00 AM,390
+Order 000368B,Bouquet,Carlyle Arriola,Jocel,D002,No,No,University of the Visayas,1-Aug-25,1:00 PM,"1,700"
+Order 000370B,Bouquet,Macy Matuto,Janiarre Jereza,F001,No,No,"Positano Mactan, The Mactan Newtown, Lapu-Lapu City",1-Aug-25,1:00 PM,850
+Order 000380A,Flower and Coffee, Juniel Burasca,Kate Ann Mari Magday,Dark Gan Rose,Iced Vanilla,No,"Jollibee Countrymall, Banilad",1-Aug-25,2:00 PM,390
+Order 000383A,Flower and Coffee,Vince Cyril Seron ,Rowie Faye Torion,Red Rose,Iced Caramel Macchiato,No,"376-N, Vicitacion Street, Cebu city ",1-Aug-25,2:00 PM,670
+Order 000382A,Flower and Cake,Mark Ian,Juliana Paran,Roses,No,No,Sitio.Villa Kalubihan Basketball Court Basak San Nicolas,1-Aug-25,3:00 PM,"1,500"
+Order 000375A,Flower and Coffee,Shane ,Joany,Pink Roses,Iced Americano,No,"Palawan Pawn Shop, Nivel Hills ",1-Aug-25,4:00 PM,670
+Order 000380A,Flower and Coffee,Glenndale ,Ian,Tri Color Carnation,Iced Matcha Latte,No,Quest Hotel ,1-Aug-25,4:00 PM,690
+Order 000368A,Flower and Coffee,Justin G. Laida,Marnie Almario,China Roses Blue,Iced Salted Caramel,No,"Portville Prime Bankal, Lapu-Lapu City, Cebu ",1-Aug-25,4:00 PM,"2,250"
+Order 000377B,Bouquet,Nymhia Chavez,Nymhia Chavez,F002,No,No,Radisson Blu Cebu,1-Aug-25,5:00 PM,780
+Order 000382A,Flower and Coffee,Justin Claude Delgado,Preche Ann Baldos,Dark Pink Sunflower,Iced Caramel Macchiato,No,Saint Vincent General Hospital,2-Aug-25,1:30 PM,480
+Order 000361D ,Flower Round Box,Reah Cabilao,Arwen Rae,,No,No,Secret Base,2-Aug-25,3:30 PM,
+Order 000384A,Flower and Coffee,Jonas Ocampo,Vanessa Peñarubia,Large Blue Rose,Strawberry Matcha,No,Griffin Hotel,2-Aug-25,5:00 PM,670
+Order 000360B,Bouquet,Shaina Bernales ,Mykha,"Yellow Gerbera, Carnations, and White Lilies",No,No,Horizons 101,2-Aug-25,5:30 PM,"2,600"
+Order 000382A,Flower and Coffee,Jhon Kenrick Villaces,Ester Linda Condia,Dark Blue Sunflower,Hot Spanish Latte,No,"8WG2+RPC, La Guardia Ext., Cebu City, 6000 Cebu",2-Aug-25,5:30 PM,480
+Order 000371A,Flower and Coffee,Jas Perez,Paloy,Blue Carnation,Iced Spanish Latte,No,"Visayas Command, Apas, Cebu City",4-Aug-25,10:00 AM,690
+Order 000385A,Flower and Coffee,Ann Marie Cenit,Tricia Marie Flores,Daisy Carnation,Iced Caramel Macchiato,No,"One Montage, Archbishop Reyes Ave. Cebu City",4-Aug-25,10:00 AM,730
+Order 000363A,Flower and Coffee,Nekko Mercado,Rhishie Donaire,Tri Color Carnation,Hot Spanish Latte,No,"Streetscape Mall, Kanteki Mitsuboshi Wagyu Yakiniku, Paseo Saturnino, Cebu City, 6000 Cebu",4-Aug-25,12:00 PM,690
+Order 000386A,Flower and Coffee,Camille Castronuevo ,Marenilla Camento  ,Gan Rose Light,Iced Matcha Latte,No,"PBCom Lapu-Lapu City · The Arcade, Quezon National Highway, Pajo, Lapu-Lapu City",4-Aug-25,3:00 PM,390
+Order 000389D,Flower Round Box,Xav Dmlr,Xav Dmlr,D003,No,No,Pick-Up,5-Aug-25,9:00 AM,"1,600"
+Order 000387F,Bouquet,Nikki Noel Bagohin,Merylyn Z. Bagohin,F006,No,No,"Robinslane Sub. Casili, Phase 2 Lot 74C , Casili Consolacion Cebu",5-Aug-25,10:00 AM,"1,400"
+Order 000390A,Flower and Coffee,Edward Nob,Jwalt,Blue Peony,No,No," Sembrano’s Residence, 465-A P. del Rosario Extension, Cebu City",5-Aug-25,5:00 PM,690
+Order 000391A,Flower and Coffee,ZN,ZN,Tricolor Carnations,Iced Spanish Latte,No,Palms Dormitory Tombis Street,5-Aug-25,5:50 PM,690
+Order 000388B,Bouquet,Love Marie ,Zyrah ,"Lilies, Roses, Gypso",No,No,"JKR Ladies Dormitory, A. Tormis St., Cebu City",5-Aug-25,7:00 PM,
+Order 000398A,Flower and Coffee,Aira Zulaica ,Aki ,Gan Rose Dark,Iced Latte,No,S and S Industrial Mandaue ,6-Aug-25,3:30 PM,390
+Order 000397A,Flower and Coffee,Merry Chris Famat,Papa sarE,Light Gan Rose,No,No,Mactan-Cebu International Airport Terminal 1 Arrival Area,6-Aug-25,5:30 PM,390
+Order 000395A,Flower and Coffee,Charina,Vanine,Blue Peony,Iced Caramel Macchiato,No,"0329 Victor vega Street, Cubacub Mandaue City, 6014",7-Aug-25,10:00 AM,690
+Order 000392A,Flower and Coffee,Justin,Leonemae,Light Blue Sunflower,Cold Brew ,No,"Shell, 7 R. Duterte St, Banawa, Cebu City",7-Aug-25,1:30 PM,480
+Order 000383A,Flower and Coffee,Ysa Advincula,Jeff Granada,Dark Blue Sunflower ,Iced Americano,No,"Box Mini Urgello, Tambis St. Cebu City",7-Aug-25,2:00 PM,480
+Order 000398B,Bouquet,Richard John Soria,Trisha Tan,B006,No,No,"JTH Apartment Bldg 2, Nasipit, Brgy Talamban Cebu City",7-Aug-25,7:00 PM,"1,800"
+Order 000396A,Flower and Coffee,Shan Kelly Dima-angay,Glen Reyes,China Rose Blue,Hot Caramel Macchiato,No,University of Cebu Medical Center,7-Aug-25,7:30 PM,720
+Order 000393B,Bouquet,Louie Anthony Alcaraz,Alex,Carnacions ,No,No,Pick-Up,8-Aug-25,9:00 AM,
+Order 000402A,Flower and Coffee,Jannica Ruiz,Jannica ,Light Pink Gan Rose,Iced Spanish Latte,No, Cebu Landmasters Inc,8-Aug-25,10:00 AM,390
+Order 000384B,Bouquet,Engr. V,Ms. Key Grace Remotin ,B004 ,No,No,"Labangon Town Center, Groundfloor Unit#2, Happy Tails Veterinary Clinic",8-Aug-25,11:30 AM,"2,300"
+Order 000406A,Flower and Coffee,Nenette Bongcac,Angel,Pink Large Dried Rose,Hibiscus Tea x Lemon,No,IEC Concention Center,8-Aug-25,1:00 PM,670
+Order 000403A,Flower and Coffee,Clarice Gildo,Charmaine Abapo,Light Blue Sunflower ,Iced Caramel Macchiato,No,"Mitsubishi Motors, M.C Briones Maguikay Mandaue",8-Aug-25,1:30 PM,480
+Order 000308A,Flower and Coffee,Cristine Agohob,Merie Cris Sumalpong,Purple Large Rose,Iced Caramel Macchiato,No,"Thai Boran Century Plaza branch, Cebu City ",8-Aug-25,2:00 PM,670
+Order 000405A,Flower and Coffee,Mark Mesiona,Janneva Emnace,Pink Large Dried Rose,Iced Matcha Latte,No,"Sitio Colo, Barangay Inayawan, Cebu City",8-Aug-25,3:00 PM,670
+Order 000400E,Flower and Tote Bag,Jonzy Cruz,Jonzy Cruz,E002,No,No,Pick-Up,8-Aug-25,4:00 PM,"1,500"
+Order 000401A,Flower and Coffee,Junmar Dinopol,Mary Lou Panerio,Large Pink Rose,Hibiscus Tea x Lemon,No,"Near Eloisa Royal Hotel Maximo V. Patalinjug, Jr. Avenue, Bahay, Lapu-lapu",8-Aug-25,4:30 PM,670
+Order 000410A,Flower and Coffee,Katrina Ariola,Maria Monique Aguilar,Gan Rose Light,Hot Green Tea x Lemon,No,"La Guardia Flats 1 La Guardia Ext, Cebu City",8-Aug-25,5:30 PM,390
+Order 000399A,Flower and Coffee,Nhazty Mayo,Donna,Gan Rose Purple,Butterscotch,No,ChongHua Hospital Fuente,9-Aug-25,10:00 AM,390
+Order 000394A,Flower and Coffee,Jacky Pepito,Jacky Pepito,Red Rose,Hot Lemon Tea,No,Block 5 Lot 7 Modena Subdivision Basak Lapu Lapu City Cebu,9-Aug-25,10:00 AM,670
+Order 000394A,Flower and Coffee,Jacky Pepito,Jacky Pepito,Yellow Gan Rose,No,No,Block 5 Lot 7 Modena Subdivision Basak Lapu Lapu City Cebu,9-Aug-25,10:00 AM,390
+Order 000401A,Flower and Coffee,Gerardo Yray,Kristine Reyes,Pink Large Dried Rose,Iced Spanish Latte,No,"8 Justice St, Peace Valley Lahug Cebu City ",9-Aug-25,11:30 AM,670
+Order 000408F,Bouquet,Pepito Anito,Mary Anthonette Dy,F001,No,No,Pick-up,9-Aug-25,2:00 PM,850
+Order 000407A,Flower and Coffee,Jan Rissa Abalayan,Lele,Light Blue Sunflower,Hot Matcha Latte,No,"New Homewise Residences, Junquera St., San Antonio Pob.",9-Aug-25,5:00 PM,480
+Order 000409A,Flower and Coffee,James Uy,Doc Mercy Canonigo, Large Blue Rose,Hot Latte,No,Room 203 AWPM bldg. M.C. Briones street Ibabao Estancia Mandaue City,9-Aug-25,5:00 PM,670
+Order 000411,Flower x Cake x Coffee,Hannah Mae Lagman,Hannah Mae Lagman,Flower with Cake,Iced Matcha Latte,No,"St. Mary Dormitory, F. Ramos St. Cebu City",11-Aug-25,10:00 AM,
+Order 000413A,Flower and Coffee, Lacksmae, Lacksmae,Tri Color Carnacion,Iced Matcha Latte,No,"Cebu City Hall, City Planning Development Office",11-Aug-25,10:30 AM,690
+Order 000412A,Flower and Coffee,Febbie Fausto,Kimberly Pareño ,Red Rose,Hot Latte,No,Cebu City Jail Male Dormitory ,11-Aug-25,11:00 AM,670
+Order 000404F,Bouquet,Franc Torres,Faith Torres, F004,No,No,"Gold Aces Cebu Auto Sales, Jamestown, Mantawi Avenue, Tipolo, Mandaue City, Philippines",11-Aug-25,1:00 PM,880
+Order 000414B,Bouquet,Cian Anthony Cardoza,Mia Lourdes,B004,No,No,"Forest Hills Road, Banawa",11-Aug-25,5:00 PM,"2,300"
+Order 000369B,Bouquet,Louis Windel G. Mendoza,Louise Mendoza,B005,No,No,"My Dormhaus Entrance, A. R Villanueva Street, Cebu City",23-Aug-25,10:00 AM,"2,600"
+,,,,,,,,,,
+,Bouquet,Douh Ann Martino,Cherrie Wella Catubag,F001,No,No,"PMFTC INC. Banilad, Mandaue City (in front of Ceby Home Builders)",23-Feb-26,11:00 AM,990
+,Flower and Coffee,Fernando Ouano Jr. ,Fernando Ouano Jr. ,China Rose Tulips,Iced Salted Caramel,No,Bulacao Cebu City (near UC Bulacao),23-Feb-26,5:00 PM,1980

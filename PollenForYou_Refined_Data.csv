@@ -1,0 +1,237 @@
+Delivery Date,Month,DayOfWeek,Day,Delivery Time,Delivery_Hour,Item,Coffee / Non-Coffee,Pet Bottle,Price
+2025-06-10,6.0,1.0,10.0,1:30 PM,13.5,Flower and Coffee,Spanish Latte,No,855.0
+2025-06-11,6.0,2.0,11.0,5:00 PM,17.0,Flower and Coffee,Matcha Latte,No,390.0
+2025-06-14,6.0,5.0,14.0,3:30 PM,15.5,Flower and Coffee,Coffee,Yes,730.0
+2025-06-15,6.0,6.0,15.0,8:00 AM,8.0,Flower and Coffee,Coffee,No,480.0
+2025-06-15,6.0,6.0,15.0,8:00 AM,8.0,Flower and Coffee,Caramel Machiatto,No,640.0
+2025-06-15,6.0,6.0,15.0,8:00 AM,8.0,Flower and Coffee,Cafe Latte,No,640.0
+2025-06-15,6.0,6.0,15.0,8:30 AM,8.5,Flower and Coffee,Americano,Yes,520.0
+2025-06-15,6.0,6.0,15.0,9:00 AM,9.0,Flower and Coffee,Caramel Macchiato,No,690.0
+2025-06-15,6.0,6.0,15.0,9:30 AM,9.5,Flower and Coffee,Hot Americano,No,480.0
+2025-06-15,6.0,6.0,15.0,9:30 AM,9.5,Flower and Coffee,Iced Spanish Latte,Yes,520.0
+2025-06-15,6.0,6.0,15.0,10:00 AM,10.0,Flower and Coffee,Salted Caramel,No,480.0
+2025-06-15,6.0,6.0,15.0,10:30 AM,10.5,Flower and Coffee,Iced Americano,No,640.0
+2025-06-15,6.0,6.0,15.0,10:30 AM,10.5,Flower and Coffee,Coffee,Yes,680.0
+2025-06-15,6.0,6.0,15.0,10:30 AM,10.5,Flower and Coffee,Vanilla Latte,No,764.0
+2025-06-15,6.0,6.0,15.0,1:00 PM,13.0,Bouquet,No,No,937.0
+2025-06-15,6.0,6.0,15.0,1:30 PM,13.5,Flower and Coffee,Iced Coffee,Yes,520.0
+2025-06-15,6.0,6.0,15.0,2:30 PM,14.5,Flower and Coffee,Iced Coffee,No,480.0
+2025-06-16,6.0,0.0,16.0,9:00 AM,9.0,Flower and Coffee,Iced Matcha Latte,No,390.0
+2025-06-16,6.0,0.0,16.0,5:00 PM,17.0,Flower and Coffee,Iced Caramel Macchiato,No,390.0
+2025-06-17,6.0,1.0,17.0,12:00 PM,12.0,Flower and Coffee,Hot Spanish Latte,Yes,730.0
+2025-06-17,6.0,1.0,17.0,12:30 PM,12.5,Flower and Coffee,Hot Caramel Machiatto,No,730.0
+2025-06-17,6.0,1.0,17.0,2:30 PM,14.5,Flower and Coffee,Matcha Latte,No,670.0
+2025-06-17,6.0,1.0,17.0,5:00 PM,17.0,Flower and Coffee,Hot Latte,No,480.0
+2025-06-17,6.0,1.0,17.0,6:00 PM,18.0,Flower and Coffee,Iced ( Salted Caramel),No,480.0
+2025-06-17,6.0,1.0,17.0,6:30 PM,18.5,Bouquet,No,No,850.0
+2025-06-17,6.0,1.0,17.0,6:45 PM,18.75,Flower Bouquet,No,No,2000.0
+2025-06-18,6.0,2.0,18.0,6:30 PM,18.5,Flower and Letter,No,No,670.0
+2025-06-19,6.0,3.0,19.0,9:00 AM,9.0,Bouquet,Non-Coffee Iced,Yes,1740.0
+2025-06-19,6.0,3.0,19.0,11:00 AM,11.0,Black Red Rose with Korean Bag,Hot Caramel Machiatto,No,1700.0
+2025-06-19,6.0,3.0,19.0,3:30 PM,15.5,Flower and Coffee,Hot Latte,No,377.0
+2025-06-20,6.0,4.0,20.0,11:00 AM,11.0,Flower and Coffee,Hot Caramel Macchiato,Yes,710.0
+2025-06-20,6.0,4.0,20.0,1:30 PM,13.5,Flower and Coffee,Drip Coffee,No,1500.0
+2025-06-20,6.0,4.0,20.0,3:00 PM,15.0,Flower and Coffee,2 Hot Salted Caramel and 1 Iced Caramel Macchiato,No,640.0
+2025-06-20,6.0,4.0,20.0,3:30 PM,15.5,Flower and Coffee,Iced Spanish Latte,No,690.0
+2025-06-20,6.0,4.0,20.0,4:00 PM,16.0,Flower and Coffee,Iced Matcha Latte,No,670.0
+2025-06-20,6.0,4.0,20.0,4:00 PM,16.0,Flower and Coffee,Iced Matcha Latte,No,390.0
+2025-06-20,6.0,4.0,20.0,5:00 PM,17.0,Flower and Coffee,No,No,1500.0
+2025-06-26,6.0,3.0,26.0,10:30 AM,10.5,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-06-26,6.0,3.0,26.0,12:30 PM,12.5,Bouquet,No,No,2000.0
+2025-06-26,6.0,3.0,26.0,1:30 PM,13.5,Bouquet,No,No,1800.0
+2025-06-27,6.0,4.0,27.0,9:30 AM,9.5,Flower and Coffee,HOT Caramel Macchiato,No,670.0
+2025-06-27,6.0,4.0,27.0,10:30 AM,10.5,Bouquet,No,No,4300.0
+2025-06-27,6.0,4.0,27.0,3:00 PM,15.0,Flower and Coffee,Iced Spanish Latte,No,480.0
+2025-06-27,6.0,4.0,27.0,4:00 PM,16.0,Flower and Coffee,Butterscotch,No,480.0
+2025-06-27,6.0,4.0,27.0,5:30 PM,17.5,Flower and Coffee,Hot Americano,No,690.0
+2025-06-28,6.0,5.0,28.0,10:30 AM,10.5,Flower and Coffee,No,No,670.0
+2025-06-28,6.0,5.0,28.0,12:00 PM,12.0,Flower and Coffee,Spanish Latte,No,670.0
+2025-06-28,6.0,5.0,28.0,2:30 PM,14.5,Flower and Cake,No,No,1400.0
+2025-06-30,6.0,0.0,30.0,12:15 PM,12.25,Flower and Coffee,Salted Caramel,No,730.0
+2025-06-30,6.0,0.0,30.0,1:45 PM,13.75,Flower and Cake,No,No,1400.0
+2025-06-30,6.0,0.0,30.0,2:30 PM,14.5,Flower and Coffee,Coffee,No,480.0
+2025-06-30,6.0,0.0,30.0,2:30 PM,14.5,Flower and Coffee,Spanish Latte (Hot),No,690.0
+2025-06-30,6.0,0.0,30.0,5:30 PM,17.5,Flower and Coffee,Salted Caramel HOT,No,670.0
+2025-06-30,6.0,0.0,30.0,5:30 PM,17.5,Flower and Coffee,Iced Butterscotch,No,670.0
+2025-07-01,7.0,1.0,1.0,5:30 PM,17.5,Bouquet,No,No,730.0
+2025-07-02,7.0,2.0,2.0,12:00 PM,12.0,Flower and Coffee,Iced Spanish Latte,No,730.0
+2025-07-03,7.0,3.0,3.0,10:00 AM,10.0,Flower and Coffee,Iced Caramel Macchiato,No,390.0
+2025-07-03,7.0,3.0,3.0,11:00 AM,11.0,Bouquet,No,No,730.0
+2025-07-03,7.0,3.0,3.0,11:00 AM,11.0,Flower and Coffee,Matcha Latte,No,690.0
+2025-07-03,7.0,3.0,3.0,1:00 PM,13.0,Flower and Coffee,Hot Spanish Latte,No,640.0
+2025-07-03,7.0,3.0,3.0,9:00 AM,9.0,Bouquet,No,No,670.0
+2025-07-04,7.0,4.0,4.0,9:00 AM,9.0,Bouquet,No,No,4300.0
+2025-07-04,7.0,4.0,4.0,10:30 AM,10.5,Bouquet,No,No,1500.0
+2025-07-04,7.0,4.0,4.0,12:00 PM,12.0,Flower and Coffee,No,No,670.0
+2025-07-04,7.0,4.0,4.0,1:30 PM,13.5,Bouquet,No,No,670.0
+2025-07-04,7.0,4.0,4.0,2:00 PM,14.0,Flower and Coffee,Iced Caramel Macchiato,No,690.0
+2025-07-04,7.0,4.0,4.0,3:00 PM,15.0,Flower and Coffee,Hot Spanish Latte,No,390.0
+2025-07-04,7.0,4.0,4.0,3:00 PM,15.0,Bouquet,No,No,880.0
+2025-07-04,7.0,4.0,4.0,3:00 PM,15.0,Flower and Coffee,Spanish Latte,Yes,710.0
+2025-07-04,7.0,4.0,4.0,4:00 PM,16.0,Flower and Coffee,Spanish Latte,No,480.0
+2025-07-04,7.0,4.0,4.0,5:00 PM,17.0,Bouquet,No,No,850.0
+2025-07-04,7.0,4.0,4.0,7:00 PM,19.0,Flowers x Cake x Bouquet,Iced Caramel Macchiato,No,4700.0
+2025-07-05,7.0,5.0,5.0,1:00 PM,13.0,Flower and Coffee,Cold Coffee,Yes,430.0
+2025-07-05,7.0,5.0,5.0,2:40 PM,14.666666666666666,Flower and Coffee,Iced Caramel Macchiato,No,670.0
+2025-07-07,7.0,0.0,7.0,2:00 PM,14.0,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-07-07,7.0,0.0,7.0,4:00 PM,16.0,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-07-07,7.0,0.0,7.0,7:00 PM,19.0,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-07-08,7.0,1.0,8.0,10:00 AM,10.0,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-07-08,7.0,1.0,8.0,11:00 AM,11.0,Bouquet,No,No,490.0
+2025-07-08,7.0,1.0,8.0,5:40 PM,17.666666666666668,Flower and Coffee,Iced Coffee Salted Caramel,No,390.0
+2025-07-08,7.0,1.0,8.0,6:00 PM,18.0,Flower and Coffee,Iced Americano,No,670.0
+2025-07-09,7.0,2.0,9.0,7:00 AM,7.0,Flower and Coffee,Hot Spanish Latte,No,480.0
+2025-07-09,7.0,2.0,9.0,4:30 PM,16.5,Flower and Coffee,No,No,480.0
+2025-07-09,7.0,2.0,9.0,4:30 PM,16.5,Flower and Coffee,No,No,670.0
+2025-07-09,7.0,2.0,9.0,4:30 PM,16.5,Flower and Coffee,Iced Caramel Machiato Decaf,No,640.0
+2025-07-10,7.0,3.0,10.0,10:30 AM,10.5,Bouquet,No,No,670.0
+2025-07-10,7.0,3.0,10.0,3:30 PM,15.5,Bouquet,No,No,1500.0
+2025-07-10,7.0,3.0,10.0,3:30 PM,15.5,Flower and Coffee,Iced Choco,Yes,680.0
+2025-07-10,7.0,3.0,10.0,5:00 PM,17.0,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-07-10,7.0,3.0,10.0,5:30 PM,17.5,Bouquet,No,No,4300.0
+2025-07-11,7.0,4.0,11.0,12:00 PM,12.0,Flower and Coffee,Iced Choco,No,690.0
+2025-07-11,7.0,4.0,11.0,1:30 PM,13.5,Bouquet,No,No,670.0
+2025-07-11,7.0,4.0,11.0,2:30 PM,14.5,Flower and Coffee,Iced Caramel Macchiato,No,690.0
+2025-07-12,7.0,5.0,12.0,10:00 AM,10.0,Flower and Coffee,Iced Salted Caramel,No,640.0
+2025-07-12,7.0,5.0,12.0,10:30 AM,10.5,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-07-12,7.0,5.0,12.0,11:30 AM,11.5,Bouquet,No,No,880.0
+2025-07-12,7.0,5.0,12.0,12:30 PM,12.5,Bouquet,No,No,670.0
+2025-07-12,7.0,5.0,12.0,1:00 PM,13.0,Flower and Coffee,Iced Coffee,No,480.0
+2025-07-12,7.0,5.0,12.0,2:30 PM,14.5,Bouquet,No,No,1650.0
+2025-07-12,7.0,5.0,12.0,2:40 PM,14.666666666666666,Flower and Coffee,Iced Coffee,No,390.0
+2025-07-12,7.0,5.0,12.0,4:00 PM,16.0,Flower and Coffee,Iced Caramel Macchiato,No,670.0
+2025-07-12,7.0,5.0,12.0,4:00 PM,16.0,Flower and Coffee,Hot Chocolate,No,390.0
+2025-07-13,7.0,6.0,13.0,1:00 PM,13.0,Flower and Coffee,No,No,480.0
+2025-07-14,7.0,0.0,14.0,10:00 AM,10.0,Flower and Coffee,Hot Spanish Latte,No,390.0
+2025-07-14,7.0,0.0,14.0,3:00 PM,15.0,Flower and Coffee,Iced Caramel Macchiato,No,640.0
+2025-07-14,7.0,0.0,14.0,5:00 PM,17.0,Flower and Coffee,Iced Matcha,No,390.0
+2025-07-14,7.0,0.0,14.0,5:30 PM,17.5,Flower and Coffee,Spanish Latte,Yes,770.0
+2025-07-15,7.0,1.0,15.0,10:00 AM,10.0,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-07-15,7.0,1.0,15.0,3:00 PM,15.0,Flower and Coffee,Iced Spanish Latte,Yes,730.0
+2025-07-16,7.0,2.0,16.0,10:00 AM,10.0,Flower and Coffee,No,No,480.0
+2025-07-16,7.0,2.0,16.0,10:00 AM,10.0,Flower and Coffee,Hot Blue Ternate x Lemonade,No,640.0
+2025-07-16,7.0,2.0,16.0,12:45 PM,12.75,Flower and Coffee,Iced Choco,No,480.0
+2025-07-16,7.0,2.0,16.0,2:00 PM,14.0,Flower and Coffee,Iced Spanish Latte,No,480.0
+2025-07-16,7.0,2.0,16.0,2:00 PM,14.0,Bouquet,Iced Americano,No,480.0
+2025-07-16,7.0,2.0,16.0,7:30 PM,19.5,Flower and Coffee,Iced Coffee,No,670.0
+2025-07-16,7.0,2.0,16.0,8:00 PM,20.0,Flower and Coffee,Hot Latte,No,690.0
+2025-07-17,7.0,3.0,17.0,10:30 AM,10.5,Bouquet,No,No,1600.0
+2025-07-17,7.0,3.0,17.0,11:30 AM,11.5,Flower and Coffee,Hot Spanish Latte,No,480.0
+2025-07-17,7.0,3.0,17.0,11:30 AM,11.5,Flower and Coffee,Iced Spanish Latte,No,855.0
+2025-07-17,7.0,3.0,17.0,11:30 AM,11.5,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-07-17,7.0,3.0,17.0,12:30 PM,12.5,Flower and Coffee,Hot Salted Caramel,No,670.0
+2025-07-17,7.0,3.0,17.0,3:30 PM,15.5,Flower and Coffee,Drip Coffee,No,390.0
+2025-07-17,7.0,3.0,17.0,4:00 PM,16.0,Bouquet,No,No,1700.0
+2025-07-18,7.0,4.0,18.0,11:30 AM,11.5,Bouquet,No,No,670.0
+2025-07-18,7.0,4.0,18.0,4:30 PM,16.5,Flower and Coffee,Iced Caramel Macchiato,No,670.0
+2025-07-18,7.0,4.0,18.0,5:00 PM,17.0,Flower and Coffee,Hot Spanish Latte,No,640.0
+2025-07-18,7.0,4.0,18.0,5:00 PM,17.0,Flower and Coffee,Iced Choco,No,640.0
+2025-07-19,7.0,5.0,19.0,1:30 PM,13.5,Bouquet,No,No,1400.0
+2025-07-19,7.0,5.0,19.0,4:30 PM,16.5,Bouquet,No,No,780.0
+2025-07-21,7.0,0.0,21.0,9:30 AM,9.5,Flower and Coffee,Hot Matcha Latte,No,390.0
+2025-07-21,7.0,0.0,21.0,9:30 AM,9.5,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-07-21,7.0,0.0,21.0,2:00 PM,14.0,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-07-21,7.0,0.0,21.0,5:30 PM,17.5,Bouquet,No,No,880.0
+2025-07-21,7.0,0.0,21.0,5:30 PM,17.5,Flower and Coffee,Iced Spanish Latte,No,480.0
+2025-07-22,7.0,1.0,22.0,9:30 AM,9.5,Flower and Coffee,Hot Caramel Macchiato,No,670.0
+2025-07-22,7.0,1.0,22.0,9:30 AM,9.5,Flower and Coffee,Hot Salted Caramel,No,670.0
+2025-07-22,7.0,1.0,22.0,9:30 AM,9.5,Flower and Coffee,Iced Matcha Latte,No,670.0
+2025-07-22,7.0,1.0,22.0,11:00 AM,11.0,Flower and Coffee,Hot Spanish Latte,No,390.0
+2025-07-22,7.0,1.0,22.0,2:30 PM,14.5,Flower and Tote Bag,No,No,1990.0
+2025-07-22,7.0,1.0,22.0,3:00 PM,15.0,Flower and Coffee,Iced Caramel Macchiato,No,390.0
+2025-07-22,7.0,1.0,22.0,4:30 PM,16.5,Flower and Coffee,Iced Matcha Latte,No,390.0
+2025-07-22,7.0,1.0,22.0,5:00 PM,17.0,Flower and Coffee,No,No,670.0
+2025-07-23,7.0,2.0,23.0,3:00 PM,15.0,Bouquet,No,No,880.0
+2025-07-23,7.0,2.0,23.0,9:30 AM,9.5,Flower and Coffee,Hot Caramel Macchiato,No,670.0
+2025-07-23,7.0,2.0,23.0,10:00 AM,10.0,Flower and Coffee,Iced Spanish Latte,No,480.0
+2025-07-23,7.0,2.0,23.0,10:30 AM,10.5,Flower and Coffee,Hot Matcha Latte,No,670.0
+2025-07-23,7.0,2.0,23.0,11:30 AM,11.5,Flower and Coffee,Iced Spanish Latte,No,480.0
+2025-07-23,7.0,2.0,23.0,12:00 PM,12.0,Bouquet,No,No,1800.0
+2025-07-23,7.0,2.0,23.0,5:30 PM,17.5,Flower and Coffee,Iced Spanish Latte,No,520.0
+2025-07-24,7.0,3.0,24.0,11:30 AM,11.5,Flower and Cake,No,No,670.0
+2025-07-24,7.0,3.0,24.0,12:30 PM,12.5,Flower and Coffee,Iced Spanish Latte,No,480.0
+2025-07-24,7.0,3.0,24.0,1:30 PM,13.5,Flower and Cake,No,No,670.0
+2025-07-24,7.0,3.0,24.0,6:00 PM,18.0,Flower and Coffee,No,No,480.0
+2025-07-24,7.0,3.0,24.0,6:00 PM,18.0,Flower and Coffee,Hot Americano Espresso,No,480.0
+2025-07-24,7.0,3.0,24.0,6:30 PM,18.5,Flower and Coffee,Strawberry Matcha,No,390.0
+2025-07-25,7.0,4.0,25.0,9:30 AM,9.5,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-07-25,7.0,4.0,25.0,11:30 AM,11.5,Flower and Coffee,No,No,2250.0
+2025-07-26,7.0,5.0,26.0,11:00 AM,11.0,Coffee and Bouquet,Hot Latte and Iced Spanish Latte,No,1500.0
+2025-07-26,7.0,5.0,26.0,2:00 PM,14.0,Flower and Coffee,Hot Matcha Latte,No,480.0
+2025-07-26,7.0,5.0,26.0,6:00 PM,18.0,Flower and Coffee,Hot Spanish Latte,No,670.0
+2025-07-26,7.0,5.0,26.0,6:00 PM,18.0,Flower and Coffee,Iced Caramel Macchiato,No,480.0
+2025-07-28,7.0,0.0,28.0,9:30 AM,9.5,Flower and Coffee,Iced Americano,No,855.0
+2025-07-28,7.0,0.0,28.0,9:30 AM,9.5,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-07-28,7.0,0.0,28.0,11:30 AM,11.5,Flower and Coffee,Matcha Latte,No,390.0
+2025-07-28,7.0,0.0,28.0,3:00 PM,15.0,Flower and Coffee,Iced Matcha,No,640.0
+2025-07-29,7.0,1.0,29.0,11:00 AM,11.0,Flower and Coffee,Iced Salted Caramel,No,480.0
+2025-07-29,7.0,1.0,29.0,12:00 PM,12.0,Flower and Coffee,No,No,690.0
+2025-07-29,7.0,1.0,29.0,2:30 PM,14.5,Flower and Coffee,Iced Matcha Latte,No,690.0
+2025-07-29,7.0,1.0,29.0,4:00 PM,16.0,Bouquet,No,No,780.0
+2025-07-29,7.0,1.0,29.0,7:30 PM,19.5,Bouquet,No,No,1700.0
+2025-07-30,7.0,2.0,30.0,9:30 AM,9.5,Flower and Coffee,Iced Matcha Latte,No,390.0
+2025-07-30,7.0,2.0,30.0,5:00 PM,17.0,Flower and Solo Bags,No,No,1750.0
+2025-07-31,7.0,3.0,31.0,2:00 PM,14.0,Flower and Coffee,Iced Latte,No,640.0
+2025-07-31,7.0,3.0,31.0,2:00 PM,14.0,Flower and Coffee,Iced Cold Brew,No,480.0
+2025-08-01,8.0,4.0,1.0,10:00 AM,10.0,Flower and Coffee,Iced Caramel Macchiato,No,640.0
+2025-08-01,8.0,4.0,1.0,10:00 AM,10.0,Flower and Coffee,Iced Caramel Macchiato,No,690.0
+2025-08-01,8.0,4.0,1.0,10:00 AM,10.0,Flower and Coffee,Iced Salted Caramel,No,690.0
+2025-08-01,8.0,4.0,1.0,11:00 AM,11.0,Flower and Coffee,Matcha Latte,No,390.0
+2025-08-01,8.0,4.0,1.0,11:00 AM,11.0,Flower and Coffee,Matcha Latte,No,390.0
+2025-08-01,8.0,4.0,1.0,11:00 AM,11.0,Flower and Coffee,Iced Caramel Macchiato,No,390.0
+2025-08-01,8.0,4.0,1.0,1:00 PM,13.0,Bouquet,No,No,1700.0
+2025-08-01,8.0,4.0,1.0,1:00 PM,13.0,Bouquet,No,No,850.0
+2025-08-01,8.0,4.0,1.0,2:00 PM,14.0,Flower and Coffee,Iced Vanilla,No,390.0
+2025-08-01,8.0,4.0,1.0,2:00 PM,14.0,Flower and Coffee,Iced Caramel Macchiato,No,670.0
+2025-08-01,8.0,4.0,1.0,3:00 PM,15.0,Flower and Cake,No,No,1500.0
+2025-08-01,8.0,4.0,1.0,4:00 PM,16.0,Flower and Coffee,Iced Americano,No,670.0
+2025-08-01,8.0,4.0,1.0,4:00 PM,16.0,Flower and Coffee,Iced Matcha Latte,No,690.0
+2025-08-01,8.0,4.0,1.0,4:00 PM,16.0,Flower and Coffee,Iced Salted Caramel,No,2250.0
+2025-08-01,8.0,4.0,1.0,5:00 PM,17.0,Bouquet,No,No,780.0
+2025-08-02,8.0,5.0,2.0,1:30 PM,13.5,Flower and Coffee,Iced Caramel Macchiato,No,480.0
+2025-08-02,8.0,5.0,2.0,3:30 PM,15.5,Flower Round Box,No,No,670.0
+2025-08-02,8.0,5.0,2.0,5:00 PM,17.0,Flower and Coffee,Strawberry Matcha,No,670.0
+2025-08-02,8.0,5.0,2.0,5:30 PM,17.5,Bouquet,No,No,2600.0
+2025-08-02,8.0,5.0,2.0,5:30 PM,17.5,Flower and Coffee,Hot Spanish Latte,No,480.0
+2025-08-04,8.0,0.0,4.0,10:00 AM,10.0,Flower and Coffee,Iced Spanish Latte,No,690.0
+2025-08-04,8.0,0.0,4.0,10:00 AM,10.0,Flower and Coffee,Iced Caramel Macchiato,No,730.0
+2025-08-04,8.0,0.0,4.0,12:00 PM,12.0,Flower and Coffee,Hot Spanish Latte,No,690.0
+2025-08-04,8.0,0.0,4.0,3:00 PM,15.0,Flower and Coffee,Iced Matcha Latte,No,390.0
+2025-08-05,8.0,1.0,5.0,9:00 AM,9.0,Flower Round Box,No,No,1600.0
+2025-08-05,8.0,1.0,5.0,10:00 AM,10.0,Bouquet,No,No,1400.0
+2025-08-05,8.0,1.0,5.0,5:00 PM,17.0,Flower and Coffee,No,No,690.0
+2025-08-05,8.0,1.0,5.0,5:50 PM,17.833333333333332,Flower and Coffee,Iced Spanish Latte,No,690.0
+2025-08-05,8.0,1.0,5.0,7:00 PM,19.0,Bouquet,No,No,670.0
+2025-08-06,8.0,2.0,6.0,3:30 PM,15.5,Flower and Coffee,Iced Latte,No,390.0
+2025-08-06,8.0,2.0,6.0,5:30 PM,17.5,Flower and Coffee,No,No,390.0
+2025-08-07,8.0,3.0,7.0,10:00 AM,10.0,Flower and Coffee,Iced Caramel Macchiato,No,690.0
+2025-08-07,8.0,3.0,7.0,1:30 PM,13.5,Flower and Coffee,Cold Brew,No,480.0
+2025-08-07,8.0,3.0,7.0,2:00 PM,14.0,Flower and Coffee,Iced Americano,No,480.0
+2025-08-07,8.0,3.0,7.0,7:00 PM,19.0,Bouquet,No,No,1800.0
+2025-08-07,8.0,3.0,7.0,7:30 PM,19.5,Flower and Coffee,Hot Caramel Macchiato,No,720.0
+2025-08-08,8.0,4.0,8.0,9:00 AM,9.0,Bouquet,No,No,670.0
+2025-08-08,8.0,4.0,8.0,10:00 AM,10.0,Flower and Coffee,Iced Spanish Latte,No,390.0
+2025-08-08,8.0,4.0,8.0,11:30 AM,11.5,Bouquet,No,No,2300.0
+2025-08-08,8.0,4.0,8.0,1:00 PM,13.0,Flower and Coffee,Hibiscus Tea x Lemon,No,670.0
+2025-08-08,8.0,4.0,8.0,1:30 PM,13.5,Flower and Coffee,Iced Caramel Macchiato,No,480.0
+2025-08-08,8.0,4.0,8.0,2:00 PM,14.0,Flower and Coffee,Iced Caramel Macchiato,No,670.0
+2025-08-08,8.0,4.0,8.0,3:00 PM,15.0,Flower and Coffee,Iced Matcha Latte,No,670.0
+2025-08-08,8.0,4.0,8.0,4:00 PM,16.0,Flower and Tote Bag,No,No,1500.0
+2025-08-08,8.0,4.0,8.0,4:30 PM,16.5,Flower and Coffee,Hibiscus Tea x Lemon,No,670.0
+2025-08-08,8.0,4.0,8.0,5:30 PM,17.5,Flower and Coffee,Hot Green Tea x Lemon,No,390.0
+2025-08-09,8.0,5.0,9.0,10:00 AM,10.0,Flower and Coffee,Butterscotch,No,390.0
+2025-08-09,8.0,5.0,9.0,10:00 AM,10.0,Flower and Coffee,Hot Lemon Tea,No,670.0
+2025-08-09,8.0,5.0,9.0,10:00 AM,10.0,Flower and Coffee,No,No,390.0
+2025-08-09,8.0,5.0,9.0,11:30 AM,11.5,Flower and Coffee,Iced Spanish Latte,No,670.0
+2025-08-09,8.0,5.0,9.0,2:00 PM,14.0,Bouquet,No,No,850.0
+2025-08-09,8.0,5.0,9.0,5:00 PM,17.0,Flower and Coffee,Hot Matcha Latte,No,480.0
+2025-08-09,8.0,5.0,9.0,5:00 PM,17.0,Flower and Coffee,Hot Latte,No,670.0
+2025-08-11,8.0,0.0,11.0,10:00 AM,10.0,Flower x Cake x Coffee,Iced Matcha Latte,No,670.0
+2025-08-11,8.0,0.0,11.0,10:30 AM,10.5,Flower and Coffee,Iced Matcha Latte,No,690.0
+2025-08-11,8.0,0.0,11.0,11:00 AM,11.0,Flower and Coffee,Hot Latte,No,670.0
+2025-08-11,8.0,0.0,11.0,1:00 PM,13.0,Bouquet,No,No,880.0
+2025-08-11,8.0,0.0,11.0,5:00 PM,17.0,Bouquet,No,No,2300.0
+2025-08-23,8.0,5.0,23.0,10:00 AM,10.0,Bouquet,No,No,2600.0
+,,,,,13.5,,,,670.0
+2026-02-23,2.0,0.0,23.0,11:00 AM,11.0,Bouquet,No,No,990.0
+2026-02-23,2.0,0.0,23.0,5:00 PM,17.0,Flower and Coffee,Iced Salted Caramel,No,1980.0
